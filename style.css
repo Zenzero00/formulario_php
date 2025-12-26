@@ -1,0 +1,129 @@
+/* style.css - Estilo más simétrico y tipo "Bootstrap-lite" */
+* { box-sizing: border-box; }
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background: #f8f9fb;
+  color: #333;
+}
+
+/* Layout de dos columnas */
+.page {
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Mitad izquierda - imagen */
+.half-left {
+  flex: 1;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(180deg, #f0f4f8 0%, #ffffff 100%);
+}
+.half-left img {
+  max-width: 80%;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Mitad derecha - botones/form */
+.half-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+/* Contenedor dentro de la mitad derecha */
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  padding: 28px;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(17,24,39,0.06);
+}
+
+/* Botones grandes stacked */
+.big-btn {
+  width: 100%;
+  padding: 16px 18px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  border: none;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform .08s ease, box-shadow .08s ease;
+}
+.big-btn:active { transform: translateY(1px); }
+
+/* Color styles */
+.btn-login {
+  background: linear-gradient(90deg,#0d6efd,#0b5ed7);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(13,110,253,0.18);
+}
+.btn-signup {
+  background: linear-gradient(90deg,#20c997,#198754);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(32,201,151,0.14);
+}
+
+/* Formulario estilo */
+.form {
+  margin-top: 12px;
+}
+.form label {
+  display:block;
+  font-size: 13px;
+  font-weight:600;
+  margin-bottom:6px;
+}
+.form input, .form select {
+  width:100%;
+  padding:10px 12px;
+  margin-bottom:12px;
+  border-radius:8px;
+  border:1px solid #d6dbe8;
+  font-size:15px;
+}
+.form input:focus, .form select:focus {
+  outline: none;
+  border-color: #9fb3ff;
+  box-shadow: 0 6px 16px rgba(13,110,253,0.06);
+}
+
+/* Submit pequeño dentro del form */
+.form .submit {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border-radius: 8px;
+  background: #0d6efd;
+  color: #fff;
+  border: none;
+  font-weight: 700;
+  cursor:pointer;
+}
+
+/* Mensajes (usados si se desea) */
+.alert-inline {
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+/* Responsivo */
+@media (max-width: 880px) {
+  .page { flex-direction: column; padding: 20px; }
+  .half-left, .half-right { width: 100%; height: auto; }
+  .half-left img { max-width: 95%; }
+  .card { max-width: 680px; }
+}

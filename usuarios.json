@@ -1,0 +1,18 @@
+[
+    {
+        "nombre": "Admin3",
+        "apellido": "Prueba3",
+        "correo": "prueba3@gmail.com",
+        "password": "$2y$10$l2TCUwP11gCS4pGTNsti7upoqdn1FWMQlheHiwP9NAXu.lxbb1ugu",
+        "rol": "Admin",
+        "fecha_registro": "2025-11-07 23:34:52"
+    },
+    {
+        "nombre": "User1",
+        "apellido": "Prueba4",
+        "correo": "prueba4@gmail.com",
+        "password": "$2y$10$T9ztBE7fOtmNAtz7lVQ3ie7MasN1WIP87w\/Adfh9o8xCDmdJN6Lyq",
+        "rol": "Usuario",
+        "fecha_registro": "2025-11-07 23:37:31"
+    }
+]
